@@ -8,3 +8,5 @@ All'avvio del programma, appare in un angolo la scritta "Space Invaders" con il 
 Dopo che la scritta si è fermata, cominciano ad apparire una serie di quadrati bianchi sullo schermo, i quali rappresentano le "stelle" nello "spazio".
 
 **NB: attualmente l'intro ha problemi di sfarfallio e le stelle non sono uniformemente distribuite sulla finestra.**
+
+_**Aggiornamento: il problema dello sfarfallio è stato risolto aggiungendo un oggetto di tipo BufferStrategy, che "riempie" gli spazi vuoti durante il movimento della intro.**_
