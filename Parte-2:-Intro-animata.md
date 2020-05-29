@@ -1,0 +1,1 @@
+Per creare una Intro animata dobbiamo iniziare inizializzando un contatore che all'interno di un ciclo for viene decrementato rimpicciolendo così anche la grandezza della scritta. Usando il metodo repaint() all'interno dello stesso ciclo riusciamo a creare anche una successione di finestre che daranno l'impressione di "movimento". È presente però il problema dello sfarfallio.
